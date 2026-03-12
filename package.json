@@ -1,0 +1,9 @@
+{
+  "name": "today-app",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npm run dev --prefix backend-node",
+    "start": "npm run start --prefix backend-node"
+  }
+}
